@@ -1,4 +1,4 @@
-# Risk Attrition Client — Prédiction du risque d'attrition bancaire
+# Churn Risk — Prédiction du risque d'attrition bancaire
 
 **Auteur :** Aboubacar B. KOUMA
 
